@@ -1,0 +1,20 @@
+{
+  "name": "ace-onibata-showroom",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Static digital showroom for ACE ÓNIBÁTÀ",
+  "scripts": {
+    "assets": "node tools/prepare-assets.js",
+    "fonts": "node tools/copy-fonts.js",
+    "lint": "node tools/lint.js",
+    "check:assets": "node tools/check-assets.js",
+    "a11y": "node tools/a11y-test.js",
+    "test": "node tools/smoke-test.js && node tools/dom-smoke-test.js",
+    "check": "npm run lint && npm run check:assets && npm test && npm run a11y"
+  },
+  "devDependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.0",
+    "jsdom": "^31.0.1",
+    "sharp": "^0.35.6"
+  }
+}

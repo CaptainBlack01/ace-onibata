@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ACE ÓNIBÁTÀ asset review sheet</title>
+  <style>
+    body { font: 14px Arial, sans-serif; margin: 24px; background: #F7F5F0; color: #141413; }
+    h1 { font-size: 24px; }
+    p { color: #4E4B46; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
+    figure { margin: 0; background: #fff; border: 1px solid #DCD8CF; border-radius: 12px; overflow: hidden; }
+    img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; background: #EDEAE2; }
+    figcaption { padding: 8px 10px; font-size: 12px; word-break: break-all; }
+    input { width: 100%; box-sizing: border-box; margin-top: 6px; padding: 8px; }
+  </style>
+</head>
+<body>
+  <h1>ACE ÓNIBÁTÀ asset review sheet</h1>
+  <p>Use this to label each source screenshot with its SKU and angle. The images load from the original <code>Assets</code> folder.</p>
+  <div class="grid" id="grid"></div>
+
+  <script>
+    var names = [
+      "photo_2026-11-30_09-21-28.jpg",
+      "photo_2026-11-30_09-21-32.jpg",
+      "photo_2026-11-30_09-21-34.jpg",
+      "photo_2026-11-30_09-21-36.jpg",
+      "photo_2026-11-30_09-21-38.jpg",
+      "photo_2026-11-30_09-21-39.jpg",
+      "photo_2026-11-30_09-21-40.jpg",
+      "photo_2026-11-30_09-21-42.jpg",
+      "photo_2026-11-30_09-21-43.jpg",
+      "photo_2026-11-30_09-21-45.jpg",
+      "photo_2026-11-30_09-21-47.jpg",
+      "photo_2026-11-30_09-21-49.jpg",
+      "photo_2026-11-30_09-21-50.jpg",
+      "photo_2026-11-30_09-21-51.jpg",
+      "photo_2026-11-30_09-21-52.jpg",
+      "photo_2026-11-30_09-21-53.jpg",
+      "photo_2026-11-30_09-21-55.jpg",
+      "photo_2026-11-30_09-21-56.jpg",
+      "photo_2026-11-30_09-21-57.jpg",
+      "photo_2026-11-30_09-21-59.jpg",
+      "photo_2026-11-30_09-22-00.jpg",
+      "photo_2026-11-30_09-22-01.jpg",
+      "photo_2026-11-30_09-22-02.jpg",
+      "photo_2026-11-30_09-22-04.jpg",
+      "photo_2026-11-30_09-22-05.jpg",
+      "photo_2026-11-30_09-22-06.jpg",
+      "photo_2026-11-30_09-22-07.jpg",
+      "photo_2026-11-30_09-22-09.jpg",
+      "photo_2026-11-30_09-22-10.jpg",
+      "photo_2026-11-30_09-22-11.jpg",
+      "photo_2026-11-30_09-22-12.jpg",
+      "photo_2026-11-30_09-22-14.jpg",
+      "photo_2026-11-30_09-22-15.jpg",
+      "photo_2026-11-30_09-22-16.jpg",
+      "photo_2026-11-30_09-22-17.jpg",
+      "photo_2026-11-30_09-22-18.jpg",
+      "photo_2026-11-30_09-22-19.jpg"
+    ];
+    var grid = document.getElementById("grid");
+    names.forEach(function (name, index) {
+      var figure = document.createElement("figure");
+      figure.innerHTML = '<img src="../../Assets/' + name + '" alt="' + name + '" loading="lazy">' +
+        '<figcaption>' + String(index + 1).padStart(2, "0") + ' ' + name + '<input placeholder="SKU and angle"></figcaption>';
+      grid.appendChild(figure);
+    });
+  </script>
+</body>
+</html>
